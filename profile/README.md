@@ -8,16 +8,27 @@ Video and audio calling SDK and API for mobile and web apps. Free SDK, no monthl
 - [Chat SDK](https://videosdk.titliapp.com/chat-sdk)
 - [Live Hosts API](https://videosdk.titliapp.com/live-hosts-api)
 
-SDKs: Flutter, web and Node.js. iOS, Android and React Native are in beta.
-The SDK packages are not on pub.dev or npm yet; request them from the console.
+**Quick mode:** add your App Key, make a call in 5 minutes. No backend needed.
+
+## SDKs (version 0.2.0)
+
+| Platform | Install | Source |
+|---|---|---|
+| Flutter | `flutter pub add titli_video_sdk` ([pub.dev](https://pub.dev/packages/titli_video_sdk)) | [titli-video-sdk-flutter](https://github.com/titli-video-sdk/titli-video-sdk-flutter) |
+| Web and Node.js | `npm i titli-video-sdk` ([npm](https://www.npmjs.com/package/titli-video-sdk)) | [titli-video-sdk-js](https://github.com/titli-video-sdk/titli-video-sdk-js) |
+| Android (Kotlin) | `com.github.titli-video-sdk:titli-video-sdk-android:0.2.0` ([JitPack](https://jitpack.io/#titli-video-sdk/titli-video-sdk-android)) | [titli-video-sdk-android](https://github.com/titli-video-sdk/titli-video-sdk-android) |
+| iOS (Swift) | Swift Package Manager or CocoaPods, tag `0.2.0` | [titli-video-sdk-ios](https://github.com/titli-video-sdk/titli-video-sdk-ios) |
+| React Native | `npm install titli-video-sdk-react-native` ([npm](https://www.npmjs.com/package/titli-video-sdk-react-native)) | [titli-video-sdk-react-native](https://github.com/titli-video-sdk/titli-video-sdk-react-native) |
+
+Flutter, web and Node.js are generally available; iOS, Android and React Native are in beta.
 
 ## Samples
 
 | Repository | What it shows |
 |---|---|
-| [node-server-token-sample](https://github.com/titli-video-sdk/node-server-token-sample) | Express: create a call, mint join tokens, verify webhook signatures and Ed25519-signed receipts |
-| [web-video-call-sample](https://github.com/titli-video-sdk/web-video-call-sample) | Plain JavaScript: join a 1:1 video or audio call in the browser |
-| [flutter-video-call-sample](https://github.com/titli-video-sdk/flutter-video-call-sample) | Flutter (Android): join with the prebuilt call screen |
+| [web-video-call-sample](https://github.com/titli-video-sdk/web-video-call-sample) | Plain JavaScript, Quick mode: a 1:1 video or audio call in the browser with only your App Key |
+| [flutter-video-call-sample](https://github.com/titli-video-sdk/flutter-video-call-sample) | Flutter (Android), Quick mode: App Key only, prebuilt call screen |
+| [node-server-token-sample](https://github.com/titli-video-sdk/node-server-token-sample) | Optional production hardening: Express server that creates calls, mints join tokens, verifies webhooks and Ed25519-signed receipts |
 
 ## Pricing in one line
 
