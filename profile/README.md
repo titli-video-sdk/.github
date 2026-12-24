@@ -7,6 +7,7 @@ Video and audio calling SDK and API for mobile and web apps. Free SDK, no monthl
 - [Guides](https://videosdk.titliapp.com/guides)
 - [Chat SDK](https://videosdk.titliapp.com/chat-sdk)
 - [Live Hosts API](https://videosdk.titliapp.com/live-hosts-api)
+- [Titli Astro API](https://videosdk.titliapp.com/astro-api): Vedic astrology and panchang API (kundli, dasha, manglik, yogas, month panchang) in English and Hindi
 
 **Quick mode:** add your App Key, make a call in 5 minutes. No backend needed.
 
@@ -29,6 +30,13 @@ Flutter, web and Node.js are generally available; iOS, Android and React Native 
 | [web-video-call-sample](https://github.com/titli-video-sdk/web-video-call-sample) | Plain JavaScript, Quick mode: a 1:1 video or audio call in the browser with only your App Key |
 | [flutter-video-call-sample](https://github.com/titli-video-sdk/flutter-video-call-sample) | Flutter (Android), Quick mode: App Key only, prebuilt call screen |
 | [node-server-token-sample](https://github.com/titli-video-sdk/node-server-token-sample) | Optional production hardening: Express server that creates calls, mints join tokens, verifies webhooks and Ed25519-signed receipts |
+
+## Titli Astro API
+
+Vedic astrology and panchang API on the same account, keys and prepaid balance: birth chart (kundli), 12 divisional charts, ashtakavarga, Vimshottari dasha, manglik, natal yogas and month panchang, with names in English and Hindi. Early access.
+
+- [Product page](https://videosdk.titliapp.com/astro-api) · [हिंदी](https://videosdk.titliapp.com/hi/astro-api) · [API reference](https://videosdk.titliapp.com/docs/astro)
+- [titli-astro-api](https://github.com/titli-video-sdk/titli-astro-api): OpenAPI file, Postman collection and curl, Node.js and Python examples
 
 ## Pricing in one line
 
